@@ -1,5 +1,5 @@
 context:
-  version: "2.19.0"
+  version: "2.20.0"
 
 package:
   name: mcp-inspector
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://registry.npmjs.org/@modelcontextprotocol/inspector/-/inspector-${{ version }}.tgz
-  sha256: 3c5512bcbce51de3c0c7a158519d2361a86b7a26ff58a7b311d8632ff246c88c
+  sha256: 6b7025dbfbc8ac6618277d5a96f2c574adce1c418ab4e30eb5d741a408d78bc4
 
 build:
   number: 0
